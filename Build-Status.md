@@ -1,5 +1,4 @@
-## MacOs
-
-## Linux
-### ubuntu
-* 16.04
+## macOS
+* [Sierra] 10.12.1 
+## Ubuntu 
+* [16.04]
