@@ -1,1 +1,1 @@
-[Build Status]([[buildstatus]])
+[Build Status]([[BuildStatus]])
